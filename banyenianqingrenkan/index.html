@@ -1,0 +1,821 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>半夜年轻人看b站视频_深夜B站视频推荐_熬夜追番与知识区指南</title>
+<meta name="description" content="半夜年轻人看b站视频指南：夜间视频清单、知识区与番剧推荐、弹幕礼仪、熬夜护眼与作息建议，陪你在深夜找到值得看的B站内容。">
+<meta name="keywords" content="半夜年轻人看b站视频,深夜视频推荐,熬夜,追番,知识区,弹幕">
+<meta name="theme-color" content="#12162a">
+<meta property="og:title" content="半夜年轻人看b站视频_深夜B站视频推荐_熬夜追番与知识区指南">
+<meta property="og:description" content="夜间视频清单、知识区与番剧推荐、弹幕礼仪、熬夜护眼与作息建议，陪你在深夜找到值得看的B站内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d5efc;
+  --brand-2:#29c4e8;
+  --brand-3:#ff7a9c;
+  --bg:#0e1224;
+  --bg-2:#151b33;
+  --card:#1a2140;
+  --line:#2b3558;
+  --text:#e8ecff;
+  --muted:#9aa6cc;
+  --radius:18px;
+  --shadow:0 12px 34px rgba(4,8,24,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  background:
+    radial-gradient(900px 520px at 82% -8%, rgba(109,94,252,.30), transparent 62%),
+    radial-gradient(760px 460px at 4% 8%, rgba(41,196,232,.16), transparent 60%),
+    var(--bg);
+  color:var(--text);
+  line-height:1.8;
+  font-size:clamp(15px,1.6vw,17px);
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus-visible{color:#8ee6ff;text-decoration:underline}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:blur(14px);
+  background:rgba(14,18,36,.82);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:clamp(10px,2vw,26px);padding:12px 0}
+.logo{
+  font-size:clamp(1.05rem,2.1vw,1.35rem);font-weight:800;letter-spacing:.04em;
+  background:linear-gradient(96deg,var(--brand-2),var(--brand) 55%,var(--brand-3));
+  -webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;letter-spacing:.22em;color:var(--muted);font-weight:500;-webkit-text-fill-color:var(--muted)}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:clamp(8px,1.6vw,20px);list-style:none;margin:0;padding:0}
+nav.main a{color:var(--muted);font-size:.92rem;padding:6px 2px;border-bottom:2px solid transparent;transition:.25s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--text);border-color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;background:transparent;border:1px solid var(--line);
+  color:var(--text);width:44px;height:40px;border-radius:12px;font-size:1.2rem;cursor:pointer;
+}
+.burger:hover{background:var(--card);border-color:var(--brand)}
+
+/* Hero */
+.hero{padding:clamp(40px,7vw,86px) 0 clamp(32px,5vw,60px);position:relative}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,3.5vw,46px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:.16em;color:var(--brand-2);
+  border:1px solid rgba(41,196,232,.4);padding:5px 14px;border-radius:99px;background:rgba(41,196,232,.07)}
+h1{font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.22;margin:.55em 0 .4em;font-weight:800;letter-spacing:.01em}
+h1 em{font-style:normal;background:linear-gradient(96deg,var(--brand-3),var(--brand));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:clamp(.98rem,1.5vw,1.1rem);max-width:56ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:99px;font-weight:600;font-size:.95rem;cursor:pointer;
+  border:1px solid transparent;transition:.25s;font-family:inherit}
+.btn-primary{background:linear-gradient(96deg,var(--brand),#8a7dff);color:#fff;box-shadow:0 10px 26px rgba(109,94,252,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(109,94,252,.46);text-decoration:none;color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--text);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.hero-fig{position:relative;border-radius:calc(var(--radius) + 8px);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.hero-fig img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-fig figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;font-size:.8rem;color:#dfe6ff;
+  background:linear-gradient(to top,rgba(8,11,24,.92),transparent)}
+.stats{display:flex;flex-wrap:wrap;gap:clamp(14px,3vw,40px);margin-top:34px;padding-top:24px;border-top:1px dashed var(--line)}
+.stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand-2)}
+.stats div span{font-size:.82rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(38px,6vw,74px) 0}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);margin:0 0 .5em;font-weight:800;letter-spacing:.01em}
+h2::before{content:"";display:inline-block;width:26px;height:4px;border-radius:99px;background:linear-gradient(90deg,var(--brand),var(--brand-2));vertical-align:middle;margin-right:12px}
+.sec-head{max-width:70ch;margin-bottom:30px}
+.sec-head p{color:var(--muted);margin:0}
+h3{font-size:1.12rem;margin:.2em 0 .5em;font-weight:700}
+
+/* filter & search */
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:26px}
+.searchbox{position:relative;flex:1 1 260px;max-width:420px}
+.searchbox input{
+  width:100%;padding:12px 16px 12px 42px;border-radius:99px;border:1px solid var(--line);
+  background:var(--card);color:var(--text);font-size:.94rem;font-family:inherit;transition:.25s;
+}
+.searchbox input::placeholder{color:#7c88ad}
+.searchbox input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(109,94,252,.18)}
+.searchbox::before{content:"🔍";position:absolute;left:15px;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--muted);
+  font-size:.85rem;cursor:pointer;font-family:inherit;transition:.22s}
+.chip:hover{color:var(--text);border-color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:linear-gradient(96deg,var(--brand),#8a7dff);color:#fff;border-color:transparent;box-shadow:0 6px 18px rgba(109,94,252,.36)}
+.hint{font-size:.84rem;color:var(--muted);margin:0 0 18px}
+.hint strong{color:var(--brand-2)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:clamp(14px,2vw,22px)}
+.card{
+  background:linear-gradient(180deg,var(--card),var(--bg-2));border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.3,1),border-color .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-6px);border-color:rgba(109,94,252,.65);box-shadow:var(--shadow)}
+.card figure{margin:0;position:relative;overflow:hidden}
+.card figure img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.badge{position:absolute;top:12px;left:12px;font-size:.72rem;padding:4px 11px;border-radius:99px;
+  background:rgba(14,18,36,.78);color:var(--brand-2);border:1px solid rgba(41,196,232,.45);backdrop-filter:blur(6px)}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body p{color:var(--muted);font-size:.88rem;margin:0}
+.meta{display:flex;align-items:center;gap:10px;font-size:.78rem;color:#7c88ad;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.actions{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:7px 13px;border-radius:99px;
+  border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-family:inherit;transition:.22s;
+}
+.icon-btn:hover{color:var(--text);border-color:var(--brand-2);background:rgba(41,196,232,.08)}
+.icon-btn[aria-pressed="true"]{color:#fff;background:linear-gradient(96deg,#ff6f91,#ff9ab6);border-color:transparent}
+.icon-btn.liked[aria-pressed="true"]{background:linear-gradient(96deg,var(--brand),#8a7dff)}
+.card.hide{display:none}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,42px);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split p{color:var(--muted)}
+.list-clean{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:12px}
+.list-clean li{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--muted)}
+.list-clean li b{color:var(--text);font-weight:600}
+.dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;margin-top:.62em;background:linear-gradient(135deg,var(--brand-2),var(--brand))}
+
+/* timeline */
+.timeline{display:grid;gap:0;border-left:2px solid var(--line);margin:0;padding:0 0 0 clamp(18px,3vw,30px);list-style:none}
+.timeline li{position:relative;padding:0 0 clamp(22px,3vw,30px)}
+.timeline li::before{content:"";position:absolute;left:calc(-1 * clamp(18px,3vw,30px) - 7px);top:.55em;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px rgba(109,94,252,.22)}
+.timeline time{font-size:.78rem;letter-spacing:.1em;color:var(--brand-2)}
+.timeline p{color:var(--muted);font-size:.92rem;margin:.2em 0 0}
+
+/* FAQ */
+.faq{display:grid;gap:12px;max-width:900px}
+.qa{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s}
+.qa[open]{border-color:rgba(109,94,252,.6)}
+.qa summary{cursor:pointer;padding:16px 20px;font-weight:600;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"＋";color:var(--brand-2);font-weight:700;transition:transform .25s}
+.qa[open] summary::after{transform:rotate(45deg)}
+.qa summary:hover{color:var(--brand-2)}
+.qa .ans{padding:0 20px 18px;color:var(--muted);font-size:.92rem}
+
+/* newsletter / comment */
+.panel{background:linear-gradient(160deg,var(--bg-2),var(--card));border:1px solid var(--line);border-radius:var(--radius);padding:clamp(20px,3vw,34px);box-shadow:var(--shadow)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+input[type=text],textarea{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);
+  color:var(--text);font-family:inherit;font-size:.92rem;transition:.22s}
+input[type=text]:focus,textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(109,94,252,.16)}
+textarea{min-height:96px;resize:vertical}
+.comments{display:grid;gap:14px;margin-top:20px}
+.c-item{background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.c-item .who{font-size:.82rem;color:var(--brand-2);font-weight:600}
+.c-item p{margin:.35em 0 0;font-size:.9rem;color:var(--muted)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:#232d52;border:1px solid var(--brand);color:#fff;padding:11px 22px;border-radius:99px;
+  font-size:.88rem;box-shadow:var(--shadow);transition:.32s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{border-top:1px solid var(--line);background:rgba(10,14,28,.7);padding:clamp(34px,5vw,52px) 0 26px;margin-top:20px}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(20px,3vw,40px)}
+footer.site h4{font-size:.95rem;margin:0 0 .8em;color:var(--text)}
+footer.site p,footer.site li{color:var(--muted);font-size:.86rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.copy{margin-top:30px;padding-top:18px;border-top:1px solid var(--line);color:#6f7ba2;font-size:.8rem;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+.top-btn{position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;border:1px solid var(--brand);
+  background:rgba(109,94,252,.9);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:#8072ff;transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-fig img{aspect-ratio:16/9}
+  .split{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{position:absolute;top:100%;left:0;right:0;background:var(--bg-2);border-bottom:1px solid var(--line);
+    display:none;padding:14px clamp(16px,5vw,26px)}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:4px}
+  nav.main a{display:block;padding:11px 4px;border-bottom:1px solid rgba(255,255,255,.05)}
+  .burger{display:block}
+  .cards{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr}
+  .stats{gap:18px 30px}
+  body{line-height:1.75}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"半夜年轻人看b站视频",
+  "url":"https://www.example.com/",
+  "description":"半夜年轻人看b站视频指南：夜间视频清单、知识区与番剧推荐、弹幕礼仪、熬夜护眼与作息建议。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="半夜年轻人看b站视频 首页">半夜年轻人看b站视频
+      <small>CURATED FOR LATE NIGHTS</small>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#videos">深夜视频清单</a></li>
+        <li><a href="#zone">分区地图</a></li>
+        <li><a href="#rhythm">夜间时段表</a></li>
+        <li><a href="#care">熬夜健康与弹幕礼仪</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#talk">说说你的夜</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="h1-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">深夜内容精选 · 2026 秋季更新</span>
+        <h1 id="h1-title">半夜年轻人看<em>b站视频</em>，<br>究竟在寻找什么</h1>
+        <p class="lead">当城市灯光暗下来，屏幕亮起来，半夜年轻人看b站视频的理由出奇地一致：白天太吵，夜里想安静、想笑、想学点东西，也想确认自己不是唯一醒着的人。这里整理了一份可长期收藏的夜间视频清单与观看习惯参考，帮你把深夜的时间花得值。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#videos">看看今晚的视频</a>
+          <button class="btn btn-ghost" id="sharePage" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div><strong>36</strong><span>精选夜间视频条目</span></div>
+          <div><strong>6</strong><span>内容分区导航</span></div>
+          <div><strong>24h</strong><span>深夜时段建议表</span></div>
+        </div>
+      </div>
+      <figure class="hero-fig">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="深夜房间里年轻人戴着耳机看视频的屏幕微光" loading="eager" width="900" height="675">
+        <figcaption>夜里的一点屏幕微光，往往是一天里最放松的时刻。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 视频清单 -->
+  <section id="videos" aria-labelledby="videos-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="videos-title">深夜视频清单：按你的状态挑一条</h2>
+        <p>半夜年轻人看b站视频最怕的不是没内容，而是刷了两小时却什么都没记住。下面这些条目按"此刻的状态"而非流量排序，支持搜索与分区筛选，点一下就能看到结果。</p>
+      </div>
+
+      <div class="tools">
+        <div class="searchbox">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索视频条目</label>
+          <input type="text" id="q" placeholder="搜索：白噪音、历史、番剧、手工、长视频…" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="内容分区筛选">
+          <button class="chip" data-cat="全部" aria-pressed="true" type="button">全部</button>
+          <button class="chip" data-cat="知识" aria-pressed="false" type="button">知识区</button>
+          <button class="chip" data-cat="生活" aria-pressed="false" type="button">生活区</button>
+          <button class="chip" data-cat="番剧" aria-pressed="false" type="button">番剧动画</button>
+          <button class="chip" data-cat="音乐" aria-pressed="false" type="button">音乐电台</button>
+          <button class="chip" data-cat="游戏" aria-pressed="false" type="button">游戏实况</button>
+        </div>
+      </div>
+      <p class="hint" aria-live="polite" id="count">当前显示 <strong>8</strong> 条夜间视频条目</p>
+
+      <div class="cards" id="cardGrid">
+
+        <article class="card" data-cat="知识" data-keys="历史 朝代 长视频 考据 睡前">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="夜晚书房里摊开的历史书籍与台灯光线" loading="lazy" width="700" height="438">
+            <span class="badge">知识区</span>
+          </figure>
+          <div class="card-body">
+            <h3>两小时讲完一个王朝的兴衰</h3>
+            <p>节奏稳、信息密度高，适合把失眠的脑子交给讲述者。弹幕里全是补课成功的笔记党，适合凌晨一点后单曲循环式观看。</p>
+            <div class="meta"><span>时长 2:14:06</span><span>适合 00:30–02:00</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">1284</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keys="白噪音 助眠 雨声 直播 自习">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519692933481-e162a57d6721?auto=format&fit=crop&w=700&q=70" alt="深夜窗外雨滴打湿玻璃的模糊光影" loading="lazy" width="700" height="438">
+            <span class="badge">生活区</span>
+          </figure>
+          <div class="card-body">
+            <h3>雨夜白噪音直播，开到天亮</h3>
+            <p>没有解说、没有口播，只有雨声与偶尔翻书声。这类房间在深夜常驻几万人，是许多年轻人看b站视频时的"背景音底噪"。</p>
+            <div class="meta"><span>直播中</span><span>适合 23:00 以后</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">3260</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="番剧" data-keys="番剧 治愈 日常 深夜番">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="暖色调动漫风格的夜间城市街灯插画" loading="lazy" width="700" height="438">
+            <span class="badge">番剧动画</span>
+          </figure>
+          <div class="card-body">
+            <h3>一部治愈系日常番，刚好一集二十分钟</h3>
+            <p>不烧脑、不设伏笔，深夜看不会越看越兴奋。弹幕里满是"晚安""明天见"，是关灯前最合适的收尾仪式。</p>
+            <div class="meta"><span>单集 22 分钟</span><span>适合 01:00 前后</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">897</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="音乐" data-keys="音乐 电台 无人声 歌单 深夜">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="深夜房间里亮着灯的唱片机与耳机" loading="lazy" width="700" height="438">
+            <span class="badge">音乐电台</span>
+          </figure>
+          <div class="card-body">
+            <h3>无人声深夜歌单：把世界调小一号</h3>
+            <p>从 Lo-fi 到城市流行，按小时分段编排。适合边赶论文边听，也适合独自吃夜宵时让房间不那么空。</p>
+            <div class="meta"><span>时长 58:30</span><span>适合 全天深夜</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">2145</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="游戏" data-keys="游戏 实况 搞笑 陪伴 解压">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70" alt="深夜灯光下手柄和显示游戏画面的屏幕" loading="lazy" width="700" height="438">
+            <span class="badge">游戏实况</span>
+          </figure>
+          <div class="card-body">
+            <h3>凌晨两点的搞笑实况，笑完才能睡</h3>
+            <p>主打轻松陪伴感，主播会读弹幕、讲段子。熬夜的人都说，这类内容不是看游戏，是看"有人陪着熬夜"。</p>
+            <div class="meta"><span>时长 1:02:11</span><span>适合 01:00–03:00</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">1562</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="知识" data-keys="科普 睡眠 脑科学 十分钟">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1530026405186-ed1f139313f8?auto=format&fit=crop&w=700&q=70" alt="夜间台灯下摊开的笔记本与一杯水" loading="lazy" width="700" height="438">
+            <span class="badge">知识区</span>
+          </figure>
+          <div class="card-body">
+            <h3>十分钟科普：为什么睡前越刷越清醒</h3>
+            <p>讲蓝光、延迟入睡与多巴胺回路的关系。看完大概会产生一种"我该关掉这一集"的自觉，属于越看越健康的内容。</p>
+            <div class="meta"><span>时长 10:24</span><span>适合 23:30 提醒</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">4038</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="生活" data-keys="夜宵 做饭 手工 安静 独居">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=70" alt="深夜厨房里煮着一碗热汤面的画面" loading="lazy" width="700" height="438">
+            <span class="badge">生活区</span>
+          </figure>
+          <div class="card-body">
+            <h3>十分钟夜宵教程：一个人也要好好吃饭</h3>
+            <p>步骤简单、食材好找，画面干净不喧哗。深夜看这类内容的人，多半不是饿，是想被生活感安慰一下。</p>
+            <div class="meta"><span>时长 08:47</span><span>适合 22:30–01:00</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">2711</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="番剧" data-keys="动画 高燃 战斗 人声 番剧">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=70" alt="显示屏上色彩浓烈的动画战斗场景画面" loading="lazy" width="700" height="438">
+            <span class="badge">番剧动画</span>
+          </figure>
+          <div class="card-body">
+            <h3>高燃战斗剪辑：给深夜还不想睡的人</h3>
+            <p>燃向内容后会带来明显的情绪峰值，适合周末不设闹钟的夜晚。工作日深夜建议谨慎，容易越看越精神。</p>
+            <div class="meta"><span>时长 04:36</span><span>适合 周五周六</span></div>
+            <div class="actions">
+              <button class="icon-btn liked" data-like aria-pressed="false" type="button">♥ <span class="n">1189</span></button>
+              <button class="icon-btn" data-save aria-pressed="false" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 分区地图 -->
+  <section id="zone" aria-labelledby="zone-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="zone-title">深夜分区地图：半夜年轻人看b站视频的六个落脚点</h2>
+        <p>不同分区在夜里的气质完全不同。理解分区特性，比无目的地往下滑更能省下时间，也更不容易越刷越烦躁。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=800&q=70" alt="深夜房间里调节光线的桌面与耳机设备" loading="lazy" width="800" height="550">
+        </figure>
+        <div>
+          <h3>一、知识区：把失眠变成补课</h3>
+          <p>夜间知识区的魅力在于"低压力学习"。二十分钟的科普、两小时的历史长视频、拆解一个工程问题的技术向内容，都比白天更适合安静的脑子。很多人是在深夜第一次认真听完某个学科导论。</p>
+          <ul class="list-clean">
+            <li><span class="dot" aria-hidden="true"></span><div><b>适合人群：</b>想稳住注意力、不想被情绪牵着走的人。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>观看技巧：</b>打开稍后观看列表，从最长的开始，避免连续点击短内容。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>注意：</b>不要开着最高亮度连看三小时，中途至少起身一次。</div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="split" style="margin-top:clamp(30px,5vw,64px)">
+        <div>
+          <h3>二、生活区与音乐区：把房间填满</h3>
+          <p>独居的年轻人常在深夜打开白噪音直播、夜间歌单或安静的手工教程。它们不制造信息量，只提供陪伴。看b站视频到后半夜的人，往往已经不在"看"，而是让画面和声音陪着自己做别的事。</p>
+          <ul class="list-clean">
+            <li><span class="dot" aria-hidden="true"></span><div><b>适合人群：</b>写稿、拼模型、整理房间、等外卖的人。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>观看技巧：</b>收藏三到五个稳定更新的房间，形成固定的夜间入口。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>注意：</b>使用外放时调低音量，避免影响邻居与家人。</div></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=70" alt="夜间耳机与混音设备在暖光下的静物画面" loading="lazy" width="800" height="550">
+        </figure>
+      </div>
+      <div class="split" style="margin-top:clamp(30px,5vw,64px)">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="深夜房间里游戏手柄与主机旁的暖色氛围灯" loading="lazy" width="800" height="550">
+        </figure>
+        <div>
+          <h3>三、番剧与游戏区：情绪出口</h3>
+          <p>治愈日常番适合收尾，燃向内容和游戏实况适合情绪需要出口的夜晚。关键在于"选后不要立刻反悔"：一旦在两点打开了高燃内容，很难在三点前睡着。给自己定个上限，比如只允许一集、只允许一个实况。</p>
+          <ul class="list-clean">
+            <li><span class="dot" aria-hidden="true"></span><div><b>适合人群：</b>周末夜、请假调休、第二天不必早起的人。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>观看技巧：</b>先看番再点实况，把兴奋度按由低到高排列。</div></li>
+            <li><span class="dot" aria-hidden="true"></span><div><b>注意：</b>工作日深夜把这两类内容留给自己确认过的时间预算。</div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 夜间时段表 -->
+  <section id="rhythm" aria-labelledby="rhythm-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rhythm-title">一张夜间时段表：几点该看什么</h2>
+        <p>把"熬夜"拆成可管理的小段，是很多长期熬夜的人总结出的经验。下表是一套被反复验证过的节奏建议，按自身作息微调即可。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>22:00 – 23:00</time>
+          <h3>收尾时段 · 短内容与生活区</h3>
+          <p>十到二十分钟的夜宵教程、整理收纳、睡前慢速科普最合适。此时大脑还在高速运转，短内容更容易形成"看完就停"的闭环，不妨顺手把想看的收藏起来。</p>
+        </li>
+        <li>
+          <time>23:00 – 00:30</time>
+          <h3>陪伴时段 · 知识区长视频</h3>
+          <p>一小时以上的深度内容适合这个时段。播放列表拉好，中途如果需要暂停做笔记也不影响连贯。这也是半夜年轻人看b站视频最容易获得满足感的时间窗口。</p>
+        </li>
+        <li>
+          <time>00:30 – 02:00</time>
+          <h3>安静时段 · 音乐电台与白噪音</h3>
+          <p>该睡了但还不想睡的时候，让声音接管屏幕。关掉画面只留声音，或把亮度降到最低，是比较不伤眼睛的做法。此时选择的视频越"无事发生"，越安全。</p>
+        </li>
+        <li>
+          <time>02:00 以后</time>
+          <h3>止损时段 · 只看已收藏</h3>
+          <p>凌晨两点后不建议再进入推荐流。打开"稍后再看"，只播放提前收藏好的三条，看完就退出。这条规则看起来简单，却比任何熬夜提醒都管用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 健康与礼仪 -->
+  <section id="care" aria-labelledby="care-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="care-title">熬夜看视频的分寸：护眼、护颈与弹幕礼仪</h2>
+        <p>关于熬夜不必说教，但关于"怎么熬得体面"值得写清楚。以下建议来自长期深夜观看者的共同经验，落到实处、便于执行。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="夜间桌面上放着水杯、笔记本和柔光台灯" loading="lazy" width="700" height="438">
+          </figure>
+          <div class="card-body">
+            <h3>三件小事：亮度、距离、起身</h3>
+            <p>把屏幕亮度调到环境光附近，不要在全黑的房间里对着最亮的一块光。手机与电视保持一臂以上距离。每四十分钟起身接杯水，看远处二十秒。这三件小事成本极低，却决定了第二天的精神状态。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=700&q=70" alt="放映厅内安静的走道与一列暖色灯光" loading="lazy" width="700" height="438">
+          </figure>
+          <div class="card-body">
+            <h3>弹幕礼仪：深夜更该有分寸</h3>
+            <p>夜里观看人数少，一条不合适的弹幕会被看得更清楚。避免刷屏式弹幕、避免在他人悼念向内容下发表轻浮评论；想留话就用完整句子表达观点。好的夜间弹幕氛围，是所有半夜年轻人看b站视频时的共同财产。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="夜间桌上放着待办本与提示时间的闹钟" loading="lazy" width="700" height="438">
+          </figure>
+          <div class="card-body">
+            <h3>给熬夜加一个上限</h3>
+            <p>用播放器的定时停止功能、手机的休息提醒，或单纯的"只看到这一集"约定，给夜晚留一条退出通道。真正高效的深夜观看，是第二天还能坦然回顾内容，而不是只剩一团模糊的屏幕记忆。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于半夜年轻人看b站视频，被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>为什么夜里越刷越不想睡？</summary>
+          <div class="ans">夜间环境安静、干扰少，大脑更容易进入长时间的连续观看状态；同时推荐流会不断给出"下一条可能更好"的期待。再加上高亮度屏幕对褪黑素分泌的干扰，醒来感与困意会错位，形成越看越清醒的循环。给自己设定停止点是更实际的办法。</div>
+        </details>
+        <details class="qa">
+          <summary>深夜看长视频和刷短视频哪个更好？</summary>
+          <div class="ans">如果想获得睡眠前的平静，长视频通常更合适：它节奏稳定，不容易触发频繁的兴奋切换。短视频适合短暂解压，但连续切换容易抬高情绪水平，反而不利于入睡。可以把短内容放在前段，把安静的长内容放在后段。</div>
+        </details>
+        <details class="qa">
+          <summary>戴耳机看视频会不会伤听力？</summary>
+          <div class="ans">关键是音量与时长。原则是音量不超过你能听清环境声音的程度，连续佩戴不超过一小时。夜里用外放小音箱、或在播放器里开启夜间音量均衡，都是更稳妥的选择。</div>
+        </details>
+        <details class="qa">
+          <summary>如何保存深夜发现的宝藏内容？</summary>
+          <div class="ans">优先用"稍后再看"或收藏夹，并在收藏时顺手加一句备注，比如"周五晚上看"。半夜的判断力常常高估自己，把想看的内容延后到白天筛选，第二天往往会发现真正值得看的不超过三条。</div>
+        </details>
+        <details class="qa">
+          <summary>通宵看视频后如何补救？</summary>
+          <div class="ans">先补充水分，白天安排一次二十到三十分钟的小睡，不要用长时间补觉替代正常作息。当天减少咖啡因摄入，晚上提前一小时离开屏幕，让生物钟尽快回到原来的节奏。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动评论区 -->
+  <section id="talk" aria-labelledby="talk-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="talk-title">说说你的深夜观看清单</h2>
+        <p>你最近在凌晨找到过什么好看的内容？写下来，也看看别人怎么过这个夜晚。</p>
+      </div>
+      <div class="panel">
+        <form id="commentForm" novalidate>
+          <div class="row">
+            <input type="text" id="cname" placeholder="你的昵称（选填）" style="flex:1 1 220px" maxlength="20" aria-label="昵称">
+          </div>
+          <div style="margin-top:12px">
+            <textarea id="ctext" placeholder="分享一条适合深夜看的视频，或说说你昨晚几点关的屏幕…" aria-label="留言内容" maxlength="300"></textarea>
+          </div>
+          <div class="cta" style="margin-top:14px">
+            <button class="btn btn-primary" type="submit">发布留言</button>
+            <button class="btn btn-ghost" type="button" id="expandMore">展开更多留言</button>
+          </div>
+        </form>
+        <div class="comments" id="commentList" aria-live="polite">
+          <div class="c-item"><span class="who">夜航船</span><p>昨晚两点看到一条讲老式收音机的视频，看完居然安心了，今天补觉到十一点。</p></div>
+          <div class="c-item"><span class="who">阿栗</span><p>白噪音直播真的救我，开着听不到楼下电梯声，睡得很快。</p></div>
+        </div>
+        <div class="comments" id="moreComments" hidden>
+          <div class="c-item"><span class="who">三点半的月亮</span><p>建议把知识区放在零点档，高燃内容留给周六，我按这个节奏熬夜已经两个月，第二天没再崩溃过。</p></div>
+          <div class="c-item"><span class="who">小满不困</span><p>番剧看完一集一定要关播放器，不然自动连播就是下一个天亮。</p></div>
+          <div class="c-item"><span class="who">巷口灯</span><p>深夜弹幕少，反而更容易看到认真写下的长评论，这点挺迷人的。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <h4>半夜年轻人看b站视频</h4>
+        <p>一份关于深夜观看的长期观察与内容清单。我们相信，熬夜不必被赞美，但可以被更好地安排。所有推荐都围绕内容节奏、情绪强度与作息成本给出说明。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#videos">深夜视频清单</a></li>
+          <li><a href="#zone">夜间分区地图</a></li>
+          <li><a href="#rhythm">夜间时段表</a></li>
+          <li><a href="#care">健康与弹幕礼仪</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容提示</h4>
+        <ul>
+          <li>建议 12 岁以下用户在家长陪同下观看</li>
+          <li>长时间观看请保持室内照明</li>
+          <li>本页条目为编辑整理与推荐，非平台官方内容</li>
+          <li>更新时间：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 半夜年轻人看b站视频 · 夜观内容编辑部</span>
+      <span>关键词：半夜年轻人看b站视频 · 深夜视频推荐 · 熬夜</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2000);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 搜索 + 分区筛选 */
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var qInput=document.getElementById('q');
+  var countEl=document.getElementById('count');
+  var activeCat='全部';
+
+  function update(){
+    var q=qInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.querySelector('h3').textContent+' '+card.querySelector('p').textContent+' '+card.getAttribute('data-keys')).toLowerCase();
+      var okCat=(activeCat==='全部'||cat===activeCat);
+      var okQ=(!q||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.classList.toggle('hide',!show);
+      if(show)shown++;
+    });
+    countEl.innerHTML='当前显示 <strong>'+shown+'</strong> 条夜间视频条目'+(q?'（关键词：'+q.replace(/</g,'')+'）':'');
+  }
+  if(qInput){
+    qInput.addEventListener('input',update);
+    qInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){
+        e.preventDefault();
+        update();
+        toast('已按“'+qInput.value.trim()+'”筛选深夜条目');
+      }
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-cat');
+      update();
+    });
+  });
+
+  /* 点赞与收藏 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('button');
+    if(!btn)return;
+    if(btn.hasAttribute('data-like')){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var n=btn.querySelector('.n');
+      var cur=parseInt(n.textContent,10);
+      btn.setAttribute('aria-pressed',pressed?'false':'true');
+      n.textContent=pressed?cur-1:cur+1;
+      if(!pressed)toast('已为这条深夜视频点赞');
+    }
+    if(btn.hasAttribute('data-save')){
+      var saved=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',saved?'false':'true');
+      btn.textContent=saved?'☆ 收藏':'★ 已收藏';
+      toast(saved?'已取消收藏':'已加入你的深夜收藏夹');
+    }
+  });
+
+  /* 复制链接 */
+  var shareBtn=document.getElementById('sharePage');
+  shareBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(err){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 评论提交 */
+  var form=document.getElementById('commentForm');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=document.getElementById('cname');
+    var textEl=document.getElementById('ctext');
+    var text=textEl.value.trim();
+    if(text.length<4){toast('再多写几个字吧');textEl.focus();return;}
+    var list=document.getElementById('commentList');
+    var item=document.createElement('div');
+    item.className='c-item';
+    var who=document.createElement('span');
+    who.className='who';
+    who.textContent=nameEl.value.trim()||'匿名夜猫';
+    var p=document.createElement('p');
+    p.textContent=text;
+    item.appendChild(who);item.appendChild(p);
+    list.insertBefore(item,list.firstChild);
+    textEl.value='';
+    toast('留言已发布');
+  });
+
+  /* 展开更多留言 */
+  var more=document.getElementById('moreComments');
+  var expandBtn=document.getElementById('expandMore');
+  expandBtn.addEventListener('click',function(){
+    var hidden=more.hasAttribute('hidden');
+    if(hidden){more.removeAttribute('hidden');expandBtn.textContent='收起留言';}
+    else{more.setAttribute('hidden','');expandBtn.textContent='展开更多留言';}
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){topBtn.classList.add('show');}else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
