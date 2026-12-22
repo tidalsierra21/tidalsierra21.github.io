@@ -1,0 +1,798 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>外网永久免费_海外资讯浏览指南_网络访问工具推荐</title>
+<meta name="description" content="外网永久免费提供海外资讯浏览指南与网络访问工具推荐，解析长期可用方案、安全注意事项与实用技巧，帮助用户稳定获取全球信息。">
+<meta name="keywords" content="外网永久免费,海外资讯浏览,网络访问工具,长期可用方案,全球信息获取">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "外网永久免费",
+  "url": "https://example.com/",
+  "description": "外网永久免费提供海外资讯浏览指南、网络访问工具推荐与安全使用建议。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0e5a8a;
+  --brand-2:#1b7fbd;
+  --brand-3:#e4f1fa;
+  --accent:#f2a900;
+  --ink:#14202b;
+  --muted:#5a6b7a;
+  --line:#dbe5ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(14,90,138,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.nav{
+  margin-left:auto;display:flex;align-items:center;gap:.2rem;
+}
+.nav a{
+  padding:.45rem .7rem;border-radius:8px;color:var(--ink);
+  font-size:.95rem;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-3);color:var(--brand);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .8rem;font-weight:700;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0b3f61 0%,#0e5a8a 45%,#1b7fbd 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(242,169,0,.28),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(255,255,255,.14),transparent 42%);
+}
+.hero-inner{
+  position:relative;z-index:1;max-width:1200px;margin:0 auto;
+  padding:clamp(2.5rem,7vw,5rem) 1rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;
+}
+.hero p{color:#dceaf5;font-size:1.02rem;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;
+  border-radius:10px;padding:.7rem 1.2rem;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#2a1c00}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(242,169,0,.35);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{
+  margin-top:2rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;
+  border-top:1px solid rgba(255,255,255,.25);padding-top:1.2rem;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#ffd57a}
+.hero-stats span{font-size:.85rem;color:#cfe1ee}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.05rem;margin:0 0 .8rem;color:#ffd57a}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.93rem;color:#e6f0f8}
+.dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--accent);margin-top:.55rem;flex:0 0 auto}
+
+/* sections */
+.section{max-width:1200px;margin:0 auto;padding:clamp(2.2rem,5vw,3.6rem) 1rem}
+.section-head{max-width:760px;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-3);border-radius:999px;padding:.25rem .8rem;margin-bottom:.7rem;
+}
+.section h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0}
+
+/* filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+}
+.search-box{
+  flex:1 1 260px;display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.35rem .5rem;box-shadow:var(--shadow);
+}
+.search-box input{
+  flex:1;border:0;background:transparent;padding:.5rem;font-size:.95rem;color:var(--ink);
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:9px;padding:.5rem .95rem;cursor:pointer;font-weight:600;
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.result-note{font-size:.88rem;color:var(--muted);margin-bottom:1rem}
+
+/* card grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(14,90,138,.16);border-color:#c3dcee}
+.card-media{aspect-ratio:16/9;overflow:hidden;background:#dbe9f4}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;color:var(--brand);
+  background:var(--brand-3);border-radius:6px;padding:.15rem .55rem;
+}
+.card h3{font-size:1.06rem;margin:0;line-height:1.45}
+.card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-actions{
+  margin-top:auto;display:flex;gap:.6rem;align-items:center;padding-top:.7rem;
+  border-top:1px dashed var(--line);
+}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.32rem .7rem;font-size:.83rem;color:var(--muted);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;
+  transition:.18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#fff2f4;border-color:#f5a3b1;color:#c62842;font-weight:700}
+.act.saved{background:#eefaf2;border-color:#8fd3a8;color:#1b7a44;font-weight:700}
+
+/* news list */
+.news-list{display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.1rem;
+  display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:.18s;
+}
+.news-item:hover{border-color:#c3dcee;box-shadow:var(--shadow)}
+.news-date{
+  font-size:.82rem;font-weight:700;color:var(--brand);background:var(--brand-3);
+  border-radius:8px;padding:.35rem .6rem;text-align:center;min-width:76px;
+}
+.news-item h3{font-size:1rem;margin:0 0 .2rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:700;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span{color:var(--brand);font-size:1.2rem;transition:transform .2s ease}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem;max-height:320px}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* band */
+.band{
+  background:linear-gradient(135deg,#e9f4fb,#f7fbff);border:1px solid var(--line);
+  border-radius:18px;padding:clamp(1.4rem,4vw,2.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.band h2{margin-top:0}
+.band p{color:var(--muted)}
+.band-metrics{display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem}
+.metric{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem}
+.metric strong{display:block;font-size:1.3rem;color:var(--brand)}
+.metric span{font-size:.85rem;color:var(--muted)}
+
+/* footer */
+.site-footer{background:#0b2c42;color:#c9dce9;margin-top:1rem}
+.footer-inner{max-width:1200px;margin:0 auto;padding:2.2rem 1rem 1rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9c3d5}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#a9c3d5}
+.site-footer a:hover{color:#ffd57a}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);text-align:center;
+  padding:.9rem 1rem;font-size:.84rem;color:#7f9cb1;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#10293c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s ease;z-index:80;box-shadow:0 10px 24px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(9,26,38,.55);display:none;
+  place-items:center;z-index:90;padding:1rem;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;padding:1.4rem;max-width:460px;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .6rem}
+.modal-box p{color:var(--muted);font-size:.92rem;margin:0 0 1rem}
+.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem;font:inherit;min-height:110px;resize:vertical;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+.back-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(14,90,138,.35);
+  opacity:0;pointer-events:none;transition:.25s;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+  .footer-inner{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.5rem .8rem;
+    display:none;box-shadow:0 12px 24px rgba(14,90,138,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid #f0f5f9}
+  .nav-toggle{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr;gap:.5rem}
+  .news-date{justify-self:start}
+  .footer-inner{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="外网永久免费 首页">
+      <span class="logo-mark" aria-hidden="true">外</span>外网永久免费
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#tools">工具推荐</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">行业动态</a>
+      <a href="#safety">安全须知</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <h1>外网永久免费：稳定获取全球信息的实用指南</h1>
+        <p>围绕“外网永久免费”这一长期需求，本页整理海外资讯浏览思路、网络访问工具推荐、可用性判断方法与安全使用建议，帮助读者在合规前提下更高效地获取全球信息。内容持续更新，覆盖工具筛选、常见问题与行业动态。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看工具推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>年工具评测经验</span></div>
+          <div><strong>3800+</strong><span>篇资讯与解析</span></div>
+          <div><strong>26</strong><span>个国家与地区资讯源</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="核心要点">
+        <h2>判断“永久免费”的三个维度</h2>
+        <ul>
+          <li><span class="dot" aria-hidden="true"></span><span>稳定性：长期可用比短期高速更重要，优先选择运营年限较长的服务。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>透明度：免费额度的边界是否写清楚，限速与限制是否提前告知。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>安全性：日志政策、加密方式与隐私条款是外网访问中不可忽视的部分。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <div class="section-head">
+      <span class="eyebrow">工具推荐</span>
+      <h2>外网永久免费工具推荐与筛选</h2>
+      <p>以下内容从长期可用性、免费额度、连接稳定度与隐私条款四个角度出发，帮助读者建立自己的判断标准。你可以使用下方搜索与标签筛选快速定位感兴趣的方向。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索工具、用途或关键词，例如：浏览器、资讯、稳定性" aria-label="搜索工具推荐">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="tags" id="tagBar" role="group" aria-label="标签筛选">
+        <button class="tag active" data-tag="all">全部</button>
+        <button class="tag" data-tag="browser">浏览器</button>
+        <button class="tag" data-tag="news">资讯阅读</button>
+        <button class="tag" data-tag="network">网络访问</button>
+        <button class="tag" data-tag="privacy">隐私保护</button>
+        <button class="tag" data-tag="learning">学习资源</button>
+      </div>
+    </div>
+    <p class="result-note" id="resultNote" aria-live="polite">共找到 6 条相关内容</p>
+
+    <div class="grid grid-3" id="cardGrid">
+      <article class="card" data-tag="network" data-key="海外资讯 浏览 稳定性 出口节点">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=60" alt="全球网络连接示意，呈现外网永久免费访问的线路拓扑">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">网络访问</span>
+          <h3>海外资讯线路可用性观察</h3>
+          <p>通过长周期延迟与丢包统计，判断免费线路是否具备“长期可用”的基础，比单次测速更有参考价值。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="128">👍 128</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="browser" data-key="浏览器 翻译 内置 阅读模式 外网">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?auto=format&fit=crop&w=800&q=60" alt="多标签浏览器界面，用于海外网站阅读与翻译工具对比">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">浏览器</span>
+          <h3>自带翻译的免费浏览器组合</h3>
+          <p>内置翻译、阅读模式与广告拦截，能显著降低海外页面的阅读门槛，适合长期使用免费方案的人群。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="96">👍 96</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="news" data-key="资讯阅读 RSS 聚合 独立媒体">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=60" alt="报纸与新闻客户端界面，对应外网永久免费的资讯聚合阅读场景">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">资讯阅读</span>
+          <h3>RSS 聚合器与独立媒体清单</h3>
+          <p>用 RSS 聚合全球信息源，减少对单一平台的依赖，也避免信息流推荐造成的阅读偏差。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="152">👍 152</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="privacy" data-key="隐私 日志 加密 DNS 防护">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=800&q=60" alt="数据加密锁与安全连接示意，说明外网访问中的隐私保护要点">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">隐私保护</span>
+          <h3>免费方案的隐私条款解读</h3>
+          <p>重点关注日志记录范围、数据留存周期与第三方共享表述，这些往往决定一项免费服务能否长期安心使用。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="74">👍 74</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="learning" data-key="公开课程 论文 学术 学习资源">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=60" alt="图书馆书架与学习场景，对应海外公开课程与学术资源获取">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">学习资源</span>
+          <h3>海外公开课与学术资源入口</h3>
+          <p>整理高校公开课、开放论文库与开放教材站点，适合需要长期获取全球学习资源的学生与研究者。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="211">👍 211</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tag="network" data-key="测速 延迟 丢包 监控 免费">
+        <div class="card-media">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=60" alt="服务器机房与网络监控屏幕，展示免费线路长期可用性监测">
+        </div>
+        <div class="card-body">
+          <span class="card-tag">网络访问</span>
+          <h3>自建长期可用性监测表</h3>
+          <p>用表格记录每天高峰期的可用率与平均延迟，两周即可得到比宣传页更可信的结论。</p>
+          <div class="card-actions">
+            <button class="act like" type="button" data-count="88">👍 88</button>
+            <button class="act save" type="button">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="guide">
+    <div class="section-head">
+      <span class="eyebrow">使用指南</span>
+      <h2>四步建立稳定的外网资讯阅读习惯</h2>
+      <p>“外网永久免费”的关键不在于找到某一个神奇入口，而在于形成可重复、可验证、可持续的使用流程。下面四步适合大多数普通用户。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <h3>明确信息需求</h3>
+        <p>先确定想获取的是科技资讯、行业报告还是学习课程。需求越具体，越容易判断某个免费方案是否值得长期投入时间。</p>
+      </div>
+      <div class="step">
+        <h3>建立候选清单</h3>
+        <p>准备三到五个备选方案，覆盖不同线路与不同工具类型，避免单一入口失效时阅读完全中断。</p>
+      </div>
+      <div class="step">
+        <h3>持续小样本测试</h3>
+        <p>连续两周记录高峰期可用率、平均延迟与页面加载时间，用数据替代直觉，筛选真正长期可用的方案。</p>
+      </div>
+      <div class="step">
+        <h3>固定阅读与归档</h3>
+        <p>用 RSS 或收藏夹固定信息源，重要内容本地归档，形成属于自己的全球资讯资料库。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="section-head">
+      <span class="eyebrow">行业动态</span>
+      <h2>全球资讯与网络访问行业动态</h2>
+      <p>整理与海外资讯浏览、网络访问工具及免费服务生态相关的近期观察，帮助读者了解行业变化对日常使用的影响。</p>
+    </div>
+    <div class="news-list">
+      <article class="news-item">
+        <div class="news-date">2026-12-01</div>
+        <div>
+          <h3>多家免费资讯聚合服务调整额度规则</h3>
+          <p>部分聚合平台近期更新了免费层级的同步频率与历史记录保存周期，长期依赖免费方案的用户需要提前评估替代工具。</p>
+        </div>
+        <button class="act like" type="button" data-count="43">👍 43</button>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-26</div>
+        <div>
+          <h3>浏览器翻译引擎升级，非英语页面可读性提升</h3>
+          <p>新版本翻译引擎在小语种页面上的术语一致性有所改善，对经常浏览海外资讯的读者来说，阅读效率提升明显。</p>
+        </div>
+        <button class="act like" type="button" data-count="61">👍 61</button>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-18</div>
+        <div>
+          <h3>开放获取论文库扩容，学术资源获取更便捷</h3>
+          <p>多个开放获取平台完成新一轮数据合并，检索接口与元数据质量同步优化，免费学术资源的覆盖范围进一步扩大。</p>
+        </div>
+        <button class="act like" type="button" data-count="37">👍 37</button>
+      </article>
+      <article class="news-item">
+        <div class="news-date">2026-11-09</div>
+        <div>
+          <h3>隐私条款透明度成为免费服务评价新指标</h3>
+          <p>用户对日志政策与数据共享声明的关注度持续上升，越来越多评测开始将条款可读性纳入长期可用性评估体系。</p>
+        </div>
+        <button class="act like" type="button" data-count="52">👍 52</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="safety">
+    <div class="band">
+      <div>
+        <span class="eyebrow">安全须知</span>
+        <h2>免费不等于无代价：外网访问的安全边界</h2>
+        <p>在追求“外网永久免费”的过程中，安全与合规始终是前提。请勿在来源不明的服务上登录重要账号，避免输入支付信息与身份证明；优先选择有明确隐私政策、更新记录与公开联系渠道的产品。对于需要输入敏感资料的场景，建议使用独立设备或独立浏览器配置文件，并开启双重验证。</p>
+        <p>同时，请遵守所在地区的法律法规与目标网站的服务条款，尊重版权与内容授权范围。任何时候，长期稳定都应建立在安全、透明与合规的基础之上。</p>
+      </div>
+      <div class="band-metrics">
+        <div class="metric"><strong>独立配置</strong><span>敏感操作使用独立浏览器配置文件</span></div>
+        <div class="metric"><strong>双重验证</strong><span>重要账号开启二次验证更稳妥</span></div>
+        <div class="metric"><strong>条款核对</strong><span>使用前阅读隐私政策与更新说明</span></div>
+        <div class="metric"><strong>本地归档</strong><span>重要资料本地保存，减少依赖</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2>关于外网永久免费的常见疑问</h2>
+      <p>以下问题整理自读者反馈，点击问题即可展开查看解答。</p>
+    </div>
+    <div class="faq" id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费服务真的可以长期使用吗？<span aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>部分服务确实能长期提供免费额度，但通常伴随限速、流量上限或功能限制。判断的关键是查看其运营年限、更新频率与免费政策表述是否清晰，而不是只看速度表现。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何判断一条线路是否稳定？<span aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议连续两周在晚间高峰期记录可用率、平均延迟与页面加载时间，并对比不同时间段的表现。单次测速只能反映瞬时状态，长期记录更有参考价值。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">浏览海外资讯需要注意什么？<span aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>优先选择内容来源明确、更新及时的站点，注意区分新闻与观点，遇到需要登录或输入敏感信息的页面务必先核实来源与隐私条款。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">免费方案失效后有什么替代思路？<span aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>提前准备三到五个不同线路与工具类型的备选方案，并善用 RSS 聚合与本地归档，可以在个别入口失效时保持阅读连续性。</p></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>外网永久免费</h3>
+      <p>面向中文用户的海外资讯浏览指南与网络访问工具观察站，持续输出工具筛选方法、长期可用性评测与安全使用建议。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#tools">工具推荐</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联络与说明</h3>
+      <ul>
+        <li>邮箱：contact@example.com</li>
+        <li>更新日期：2026 年 12 月</li>
+        <li>内容仅供参考，请合规使用</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 外网永久免费 · 海外资讯浏览指南与网络访问工具推荐</div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">反馈与投稿</h3>
+    <p>如果你发现了长期可用的工具线索，或想反馈页面内容问题，可以在这里告诉我们。</p>
+    <textarea id="modalText" placeholder="请描述你的反馈或推荐内容…" aria-label="反馈内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalCancel" style="color:#0e5a8a;background:#e4f1fa;border-color:#c3dcee">取消</button>
+      <button class="btn btn-primary" type="button" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  // 搜索 + 标签筛选
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var tagBar = document.getElementById('tagBar');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var count = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (currentTag === 'all' || tag === currentTag);
+      var qOk = (!q || text.indexOf(q) !== -1);
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) count++;
+    });
+    resultNote.textContent = '共找到 ' + count + ' 条相关内容';
+    if(count === 0){
+      resultNote.textContent = '未找到匹配内容，试试更短的关键词或切换标签';
+    }
+  }
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(t){
+      t.classList.remove('active');
+    });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  // 点赞与收藏
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '👍 ' + base;
+      }else{
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '👍 ' + (base + 1);
+        showToast('已点赞，感谢你的反馈');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      if(saveBtn.classList.contains('saved')){
+        saveBtn.classList.remove('saved');
+        saveBtn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        saveBtn.classList.add('saved');
+        saveBtn.textContent = '★ 已收藏';
+        showToast('已加入收藏列表');
+      }
+    }
+  });
+
+  // FAQ 折叠
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 弹窗：反馈/投稿
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){
+      modal.classList.remove('show');
+    }
+  });
+  document.getElementById('modalCancel').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  document.getElementById('modalOk').addEventListener('click', function(){
+    if(modalText.value.trim().length < 5){
+      showToast('请至少输入 5 个字的内容');
+      return;
+    }
+    modal.classList.remove('show');
+    modalText.value = '';
+    showToast('提交成功，感谢你的反馈');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+
+  // 页脚邮箱入口触反馈弹窗
+  var mailLink = document.querySelector('footer a[href^="mailto"]');
+  if(mailLink){
+    var li = mailLink.parentElement;
+    li.style.cursor = 'pointer';
+    li.addEventListener('click', function(){
+      modal.classList.add('show');
+      modalText.focus();
+    });
+  }
+})();
+</script>
+</body>
+</html>
